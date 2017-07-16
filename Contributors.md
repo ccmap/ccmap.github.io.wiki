@@ -1,0 +1,34 @@
+These people have [contributed their map data](https://github.com/gjum/civmap/wiki/Contributing#how-to-contribute-voxelmap-data). Without them, ccmap would not be possible.
+
+- Aimuari
+- Asakuun
+- BennyZed
+- bewsiej
+- BigFloppyGash
+- BolleDeBoll
+- Captain_Klutz/RektTangle
+- ComradeNick
+- crimsonblod
+- CryusMan
+- Droid
+- Gnome_of_Nome
+- hiimposey
+- Hir0kee
+- IrishJews
+- Jezza
+- Kiryll
+- Magmus
+- MegraLew
+- MrLlamma
+- Peter5930
+- Ponder361
+- poortea
+- powkitty4
+- RayVochi
+- Red_Rosa
+- Runescribe
+- seldomshock
+- smartredstone
+- Soulfur
+- specificlanguage
+- Syril
